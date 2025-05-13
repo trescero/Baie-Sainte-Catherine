@@ -85,19 +85,19 @@
             align-items: center;
             gap: 13px;
 
-            max-height: 90px;
+            height: 115px;
 
             .degrees {
-                height: 90px;
-
                 display: flex;
                 flex-direction: column;
                 justify-content: space-between;
                 align-items: flex-end;
+
+                height: 100%;
             }
             .weather_bar {
                 width: 6px;
-                height: 90px;
+                height: 115px;
 
                 background: linear-gradient(
                     180deg,
@@ -108,6 +108,11 @@
         }
 
         .weather_forecast {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 5px;
             .forecast_top {
                 display: flex;
                 flex-direction: row;
