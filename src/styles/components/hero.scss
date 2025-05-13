@@ -1,5 +1,9 @@
 .hero {
-    background: url(/src/assets/images/hero_slide1.jpg);
+    background: url(/assets/images/hero_slide1.png);
+    background-position: bottom;
+    background-repeat: none;
+    background-size: cover;
+    position: relative;
     .wrapper {
         display: flex;
         flex-direction: column;
@@ -19,6 +23,12 @@
         justify-content: center;
         align-items: center;
         gap: var(--spacing-sm);
+
+        h1,
+        h2,
+        h3 {
+            color: white;
+        }
 
         .text {
             display: flex;
@@ -41,6 +51,11 @@
         background: var(--color-cartes);
 
         padding: var(--spacing-sm) var(--spacing-md);
+
+        .icon {
+            width: 50px;
+            height: 50px;
+        }
 
         .title {
             display: flex;
@@ -97,6 +112,11 @@
                 display: flex;
                 flex-direction: row;
                 gap: 10px;
+
+                .icon {
+                    height: 45px;
+                    width: 45px;
+                }
             }
             .forecast_text {
                 display: flex;
@@ -124,12 +144,55 @@
                     justify-content: center;
                     align-items: center;
 
-                    img {
+                    .icon {
                         height: 35px;
                         width: 35px;
                     }
                 }
             }
         }
+    }
+}
+
+.card_alert {
+    width: fit-content;
+
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    .top {
+        display: flex;
+        justify-items: flex-start;
+        align-items: center;
+        gap: 20px;
+
+        color: var(--color-white);
+        background: var(--color-alert);
+
+        padding: var(--spacing-sm) var(--spacing-md);
+
+        .icon {
+            width: 50px;
+            height: 50px;
+        }
+
+        .title {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 0;
+        }
+
+        h3 {
+            color: var(--color-white);
+        }
+    }
+
+    .bottom {
+        padding: var(--spacing-md) var(--spacing-xl) var(--spacing-md)
+            var(--spacing-md);
+
+        background: var(--color-white);
     }
 }
