@@ -27,6 +27,8 @@ h2 {
     color: var(--color-black);
     font-weight: 500;
     line-height: 120%;
+
+    margin: 0;
 }
 
 h3 {
@@ -34,5 +36,23 @@ h3 {
     font-family: var(--font-primary);
     color: var(--color-black);
     font-weight: 500;
+    line-height: auto;
+
+    margin: 0;
+}
+
+p {
+    margin: 0;
+}
+
+p.subtitle {
+    font-size: var(--font-size-subtitle);
+    font-weight: 400;
+    line-height: auto;
+}
+
+p.small {
+    font-size: var(--font-size-content-small);
+    font-weight: 400;
     line-height: auto;
 }
