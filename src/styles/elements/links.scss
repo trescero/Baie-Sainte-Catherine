@@ -5,9 +5,17 @@
 
 a {
     text-decoration: none;
+    font-size: var(--font-size-link);
+    color: var(--color-black);
+    font-weight: 500;
 
     &:hover {
         color: var(--color-primary);
+        text-decoration: underline;
+    }
+
+    &:active {
+        color: var(--color-primary-dark);
         text-decoration: underline;
     }
 }

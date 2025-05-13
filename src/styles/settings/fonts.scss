@@ -3,14 +3,19 @@
    ========================================================================== */
 /// Font family
 :root {
-    --font-primary: 'Montserrat', sans-serif; // titres
-    --font-secondary: 'Fira Code', monospace; // corps de texte
+    --font-primary: 'Lato', sans-serif; // titres
+    --font-secondary: 'Poppins', sans-serif; // corps de texte
 
     --font-size-content: #{typo(16px, 18px)};
+    --font-size-content-small: #{typo(10px)};
 
     /// Grosseur des textes
-    --font-size-h1: #{typo(20px, 40px)};
-    --font-size-h2: #{typo(20px, 40px)};
-    --font-size-h3: #{typo(20px, 40px)};
-    --font-size-h4: #{typo(20px, 40px)};
+    --font-size-h1: #{typo(32px, 64px)};
+    --font-size-h2: #{typo(20px, 32px)};
+    --font-size-h3: #{typo(20px, 24px)};
+
+    --font-size-subtitle: #{typo(12px, 16px)};
+
+    --font-size-button: #{typo(16px, 20px)};
+    --font-size-link: #{typo(16px, 20px)};
 }
