@@ -57,3 +57,9 @@ p.small {
     font-weight: 400;
     line-height: auto;
 }
+
+a.button {
+    font-size: var(--font-size-button);
+    font-weight: 700;
+    line-height: auto;
+}

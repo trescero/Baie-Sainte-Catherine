@@ -1,0 +1,28 @@
+.button_rounded {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 30px;
+
+    width: fit-content;
+    height: fit-content;
+
+    background: var(--color-white);
+
+    border-radius: 100px;
+    border: solid var(--color-primary) 3px;
+    color: var(--color-primary);
+
+    &:hover {
+        color: white;
+        text-decoration: none;
+        background: var(--color-primary);
+    }
+
+    &:active {
+        color: var(--color-white);
+        text-decoration: none;
+        background: var(--color-primary-dark);
+        border: solid 3px var(--color-primary-dark);
+    }
+}

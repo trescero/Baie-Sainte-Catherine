@@ -57,6 +57,6 @@
     "webpack": "^5.0.0"
   },
   "dependencies": {
-    "swiper": "^11.2.4"
+    "swiper": "^11.2.7"
   }
 }
