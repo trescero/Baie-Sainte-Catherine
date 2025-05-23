@@ -1,0 +1,14 @@
+.footer {
+    background: var(--color-primary-dark);
+    color: white;
+
+    h2,
+    h3,
+    a {
+        color: white;
+    }
+
+    .wrapper {
+        padding: var(--spacing-xl) 0;
+    }
+}

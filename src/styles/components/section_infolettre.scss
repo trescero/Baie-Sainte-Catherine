@@ -1,0 +1,17 @@
+.infolettre {
+    background: var(--color-white);
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: var(--spacing-sm);
+
+        padding: var(--spacing-lg) 0;
+    }
+
+    .champs {
+        display: flex;
+        gap: var(--spacing-sm);
+    }
+}
