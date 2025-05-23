@@ -4,13 +4,13 @@
     <div class="wrapper">
         <div class="title">
             <div class="text">
-                <h2>Bienvenu à la</h2>
-                <h1>Baie-Sainte-Catherine!</h1>
+                <h2 data-scrolly="fromTop">Bienvenu à la</h2>
+                <h1 data-scrolly="fromTop">Baie-Sainte-Catherine!</h1>
             </div>
-            <h3>Capitale de la zénitude et des baleines</h3>
+            <h3 data-scrolly="fromTop">Capitale de la zénitude et des baleines</h3>
         </div>
 
-        <div class="card_weather">
+        <div class="card_weather" data-scrolly="fromBottom">
             <div class="top">
                 <svg class="icon">
                     <use xlink:href="#icon-icon-weather"></use>
@@ -97,7 +97,7 @@
         </div>
     </div>
 
-    <div class="card_alert">
+    <div class="card_alert" data-scrolly="fromRight">
         <div class="top">
             <svg class="icon">
                 <use xlink:href="#icon-icon-alert"></use>
@@ -119,12 +119,12 @@
 
 <setion class="liens_rapides">
     <div class="wrapper">
-        <div class="section_title">
+        <div class="section_title" data-scrolly="fromBottom">
             <h1>Liens rapides</h1>
             <h2>Pour répondre a vos besoins le plus rapidement possible</h2>
         </div>
         <div class="cards_liens">
-            <a href="#actualites" class="card_link">
+            <a href="#actualites" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-actualites"></use>
@@ -133,7 +133,7 @@
                 <p>Actualités</p>
             </a>
 
-            <a href="#activites" class="card_link">
+            <a href="#activites" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon icon--stroke">
                         <use xlink:href="#icon-activites"></use>
@@ -142,7 +142,7 @@
                 <p>Activités</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-evenements"></use>
@@ -151,7 +151,7 @@
                 <p>Événements</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-permis"></use>
@@ -160,7 +160,7 @@
                 <p>Demandes de permis</p>
             </a>
 
-            <a href="#decouvrir" class="card_link">
+            <a href="#decouvrir" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon icon--stroke">
                         <use xlink:href="#icon-decouvrir"></use>
@@ -169,7 +169,7 @@
                 <p>Découvrir la Baie</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-animaux"></use>
@@ -178,7 +178,7 @@
                 <p>Animaux</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-reglements"></use>
@@ -187,7 +187,7 @@
                 <p>Règlements municipaux</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon icon--stroke">
                         <use xlink:href="#icon-bottin"></use>
@@ -196,7 +196,7 @@
                 <p>Bottin de ressources d'aide diverses</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon icon--stroke">
                         <use xlink:href="#icon-emploi"></use>
@@ -205,7 +205,7 @@
                 <p>Offre d'emploi</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-matieres"></use>
@@ -214,7 +214,7 @@
                 <p>Collectes des matières résiduelles</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon">
                         <use xlink:href="#icon-entrepreneurs"></use>
@@ -223,7 +223,7 @@
                 <p>Service aux entrepreneurs</p>
             </a>
 
-            <a href="#" class="card_link">
+            <a href="#" class="card_link" data-scrolly="fromScale">
                 <div class="card_media">
                     <svg class="icon icon--stroke">
                         <use xlink:href="#icon-matrice"></use>
@@ -239,11 +239,11 @@
 <section class="actualites" id="actualites">
     <div class="wrapper">
         <div class="section_title">
-            <h1>Actualités</h1>
-            <h2>Les dernières nouvelles de la Baie</h2>
+            <h1 data-scrolly="fromLeft">Actualités</h1>
+            <h2 data-scrolly="fromLeft">Les dernières nouvelles de la Baie</h2>
         </div>
 
-        <div class="swiper swiper_actualites">
+        <div class="swiper swiper_actualites" data-component="Carousel" data-slides="3.1" data-scrolly="fromLeft">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <a href="#" class="card_actualite">
@@ -254,10 +254,10 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>22 avril 2025</p>
-                                    <h2>La Baie Sainte-Catherine Lance un Centre Écologique</h2>
+                                    <p data-scrolly="fromBottom">22 avril 2025</p>
+                                    <h2 data-scrolly="fromBottom">La Baie Sainte-Catherine Lance un Centre Écologique</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     La Baie Sainte-Catherine inaugure un centre écologique pour la conservation des baleines et la faune marine du fleuve
                                     Saint-Laurent. Ce nouveau projet met l'accent sur le tourisme durable et la recherche scientifique locale.
                                 </p>
@@ -275,10 +275,10 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>26 mars 2025</p>
-                                    <h2>Avril - Prêt entre bibliothèques</h2>
+                                    <p data-scrolly="fromBottom">26 mars 2025</p>
+                                    <h2 data-scrolly="fromBottom">Avril - Prêt entre bibliothèques</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     Le service de prêt entre bibliothèques permet désormais aux citoyens d’accéder à un vaste réseau d’ouvrages partout au
                                     Québec. Une belle initiative pour promouvoir la lecture et la collaboration entre municipalités.
                                 </p>
@@ -296,10 +296,10 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>12 mars 2025</p>
-                                    <h2>VIACTIVE, Le plaisir de bouger en groupe gratuitement !</h2>
+                                    <p data-scrolly="fromBottom">12 mars 2025</p>
+                                    <h2 data-scrolly="fromBottom">VIACTIVE, Le plaisir de bouger en groupe gratuitement !</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     La municipalité de Baie-Sainte-Catherine est à la recherche d'un ou une bénévole pour remplir le rôle de coordinateur de
                                     l’événement.
                                 </p>
@@ -317,10 +317,10 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>5 mars 2025</p>
-                                    <h2>AVIS PUBLIC: Intervention sur le réseau eau potable - rinçage secteur Est rue Leclerc.</h2>
+                                    <p data-scrolly="fromBottom">5 mars 2025</p>
+                                    <h2 data-scrolly="fromBottom">AVIS PUBLIC: Intervention sur le réseau eau potable - rinçage secteur Est rue Leclerc.</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     Une opération de rinçage du réseau d’eau potable aura lieu dans le secteur Est de la rue Leclerc. Des baisses de pression et
                                     une eau légèrement colorée pourraient survenir temporairement. Merci de votre compréhension.
                                 </p>
@@ -330,8 +330,6 @@
                 </div>
             </div>
             <div class="swiper-pagination"></div>
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
         </div>
     </div>
     <span class="separator"></span>
@@ -340,11 +338,11 @@
 <section class="activites" id="activites">
     <div class="wrapper">
         <div class="section_title">
-            <h1>Activités</h1>
-            <h2>Tous vos loisirs regroupés dans un endroit</h2>
+            <h1 data-scrolly="fromLeft">Activités</h1>
+            <h2 data-scrolly="fromLeft">Tous vos loisirs regroupés dans un endroit</h2>
         </div>
 
-        <div class="swiper swiper_activites">
+        <div class="swiper swiper_activites" data-component="Carousel" data-slides="2.6" data-scrolly="fromLeft">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <div class="card_activite">
@@ -354,12 +352,14 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>27 avril 2025</p>
-                                    <h2>Croisières aux baleines</h2>
+                                    <p data-scrolly="fromBottom">27 avril 2025</p>
+                                    <h2 data-scrolly="fromBottom">Croisières aux baleines</h2>
                                 </div>
-                                <p>Rencontrez 13 espèces de baleines à moins de 2h30 de Québec, au coeur du meilleur site d'observation au monde!</p>
+                                <p data-scrolly="fromBottom">
+                                    Rencontrez 13 espèces de baleines à moins de 2h30 de Québec, au coeur du meilleur site d'observation au monde!
+                                </p>
                             </div>
-                            <a href="#" class="button button_rounded">Voir Plus</a>
+                            <a href="#" class="button button_rounded" data-scrolly="fromBottom">Voir Plus</a>
                         </div>
                     </div>
                 </div>
@@ -372,12 +372,14 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>23 juin 2025</p>
-                                    <h2>Baie-Sainte-Catherine, entre fleuve et nature</h2>
+                                    <p data-scrolly="fromBottom">23 juin 2025</p>
+                                    <h2 data-scrolly="fromBottom">Baie-Sainte-Catherine, entre fleuve et nature</h2>
                                 </div>
-                                <p>Rencontrez 13 espèces de baleines à moins de 2h30 de Québec, au coeur du meilleur site d'observation au monde!</p>
+                                <p data-scrolly="fromBottom">
+                                    Rencontrez 13 espèces de baleines à moins de 2h30 de Québec, au coeur du meilleur site d'observation au monde!
+                                </p>
                             </div>
-                            <a href="#" class="button button_rounded">Voir Plus</a>
+                            <a href="#" class="button button_rounded" data-scrolly="fromBottom">Voir Plus</a>
                         </div>
                     </div>
                 </div>
@@ -390,15 +392,15 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>18 juillet 2025</p>
-                                    <h2>Randonnées d'automne au fjord du Saguenay</h2>
+                                    <p data-scrolly="fromBottom">18 juillet 2025</p>
+                                    <h2 data-scrolly="fromBottom">Randonnées d'automne au fjord du Saguenay</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     À l’automne, les couleurs flamboyantes transforment le paysage du fjord du Saguenay. C’est le moment idéal pour explorer les
                                     sentiers du parc national et vivre une expérience en pleine nature. ​
                                 </p>
                             </div>
-                            <a href="#" class="button button_rounded">Voir Plus</a>
+                            <a href="#" class="button button_rounded" data-scrolly="fromBottom">Voir Plus</a>
                         </div>
                     </div>
                 </div>
@@ -411,15 +413,119 @@
                         <div class="card_content">
                             <div class="texts">
                                 <div class="card_title">
-                                    <p>21 août 2024</p>
-                                    <h2>Randonnées du parc national Fjord-du-Saguenay</h2>
+                                    <p data-scrolly="fromBottom">21 août 2024</p>
+                                    <h2 data-scrolly="fromBottom">Randonnées du parc national Fjord-du-Saguenay</h2>
                                 </div>
-                                <p>
+                                <p data-scrolly="fromBottom">
                                     Que ce soit pour les panoramas à couper le souffle, pour parcourir des forêts centenaires ou pour observer les bélugas, le
                                     parc national du Fjord-du-Saguenay offre une panoplie de parcours pour les randonneurs.
                                 </p>
                             </div>
-                            <a href="#" class="button button_rounded">Voir Plus</a>
+                            <a href="#" class="button button_rounded" data-scrolly="fromBottom">Voir Plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+    <span class="separator"></span>
+</section>
+
+<section class="decouvrir" id="decouvrir">
+    <div class="wrapper">
+        <div class="section_title">
+            <h1 data-scrolly="fromLeft">Découvir la Baie</h1>
+            <h2 data-scrolly="fromLeft">Tous ce que vous pouvez savoir à propos de la Baie</h2>
+        </div>
+
+        <div class="swiper swiper_decouvrir" data-component="Carousel" data-slides="1" data-gap="0" data-loop data-scrolly="fromLeft">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="card_decouvrir">
+                        <div class="card_media">
+                            <img src="./assets/images/img_decouvrir_1.jpg" alt="Image de paysage" />
+                        </div>
+                        <div class="card_content">
+                            <div class="texts">
+                                <div class="card_title">
+                                    <p data-scrolly="fromRight">27 avril 2025</p>
+                                    <h2 data-scrolly="fromRight">Un paysage spectaculaire</h2>
+                                </div>
+                                <p data-scrolly="fromRight">
+                                    Les montagnes majestueuses, les eaux cristallines du Saint-Laurent et les falaises imposantes créent une toile de fond
+                                    impressionnante pour vos aventures. La baie est un véritable havre de paix, idéal pour se détendre et se ressourcer.
+                                </p>
+                            </div>
+                            <a href="#" class="button button_rounded" data-scrolly="fromRight">Voir Plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card_decouvrir">
+                        <div class="card_media">
+                            <img src="./assets/images/img_decouvrir_2.jpg" alt="Image de plage" />
+                        </div>
+                        <div class="card_content">
+                            <div class="texts">
+                                <div class="card_title">
+                                    <p data-scrolly="fromRight">6 juin 2025</p>
+                                    <h2 data-scrolly="fromRight">La faune marine exceptionnelle</h2>
+                                </div>
+                                <p data-scrolly="fromRight">
+                                    Outre les célèbres baleines, vous pourrez observer une diversité impressionnante de faune, incluant des phoques, des oiseaux
+                                    marins et d’autres espèces locales. Baie-Sainte-Catherine est l'un des meilleurs endroits au Québec pour observer ces
+                                    animaux dans leur environnement naturel.
+                                </p>
+                            </div>
+                            <a href="#" class="button button_rounded" data-scrolly="fromRight">Voir Plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card_decouvrir">
+                        <div class="card_media">
+                            <img src="./assets/images/img_decouvrir_3.jpg" alt="Image de plage 2" />
+                        </div>
+                        <div class="card_content">
+                            <div class="texts">
+                                <div class="card_title">
+                                    <p data-scrolly="fromRight">17 Mars 2025</p>
+                                    <h2 data-scrolly="fromRight">Les Tides et L’Escarpement de Baie Sainte-Catherine</h2>
+                                </div>
+                                <p data-scrolly="fromRight">
+                                    Saviez-vous que la Baie Sainte-Catherine possède l'un des plus grands écarts de marée au Québec ? La région est idéale pour
+                                    observer le phénomène des marées basses et hautes, où des étendues de sable et des roches deviennent visibles, créant un
+                                    paysage en constante évolution. L'escapement rocheux qui borde la baie offre également des vues imprenables sur le fleuve et
+                                    les montagnes environnantes, ajoutant une touche spectaculaire à l'expérience de découverte.
+                                </p>
+                            </div>
+                            <a href="#" class="button button_rounded" data-scrolly="fromRight">Voir Plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="card_decouvrir">
+                        <div class="card_media">
+                            <img src="./assets/images/img_decouvrir_4.jpg" alt="Image de grotte" />
+                        </div>
+                        <div class="card_content">
+                            <div class="texts">
+                                <div class="card_title">
+                                    <p data-scrolly="fromRight">22 avril 2025</p>
+                                    <h2 data-scrolly="fromRight">Les Grottes de Baie Sainte-Catherine</h2>
+                                </div>
+                                <p data-scrolly="fromRight">
+                                    Explorez les mystérieuses grottes de Baie Sainte-Catherine, un site caché qui se dévoile lors des marées basses. Formées au
+                                    fil des siècles par l’érosion des vagues et des vents, ces cavernes naturelles sont parfaites pour les aventuriers en quête
+                                    de beauté et de tranquillité. Elles offrent un cadre unique pour découvrir la géologie locale et admirer des formations
+                                    rocheuses spectaculaires, tout en étant immergé dans la sérénité du paysage marin.
+                                </p>
+                            </div>
+                            <a href="#" class="button button_rounded" data-scrolly="fromRight">Voir Plus</a>
                         </div>
                     </div>
                 </div>
@@ -429,119 +535,13 @@
             <div class="swiper-button-next"></div>
         </div>
     </div>
-    <span class="separator"></span>
-</section>
-
-<section class="decouvrir" id="decouvrir">
-    <div class="wrapper">
-        <div class="section_title">
-            <h1>Découvir la Baie</h1>
-            <h2>Tous ce que vous pouvez savoir à propos de la Baie</h2>
-
-            <div class="swiper swiper_decouvrir">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <div class="card_decouvrir">
-                            <div class="card_media">
-                                <img src="./assets/images/img_decouvrir_1.jpg" alt="Image de paysage" />
-                            </div>
-                            <div class="card_content">
-                                <div class="texts">
-                                    <div class="card_title">
-                                        <p>27 avril 2025</p>
-                                        <h2>Un paysage spectaculaire</h2>
-                                    </div>
-                                    <p>
-                                        Les montagnes majestueuses, les eaux cristallines du Saint-Laurent et les falaises imposantes créent une toile de fond
-                                        impressionnante pour vos aventures. La baie est un véritable havre de paix, idéal pour se détendre et se ressourcer.
-                                    </p>
-                                </div>
-                                <a href="#" class="button button_rounded">Voir Plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card_decouvrir">
-                            <div class="card_media">
-                                <img src="./assets/images/img_decouvrir_2.jpg" alt="Image de plage" />
-                            </div>
-                            <div class="card_content">
-                                <div class="texts">
-                                    <div class="card_title">
-                                        <p>6 juin 2025</p>
-                                        <h2>La faune marine exceptionnelle</h2>
-                                    </div>
-                                    <p>
-                                        Outre les célèbres baleines, vous pourrez observer une diversité impressionnante de faune, incluant des phoques, des
-                                        oiseaux marins et d’autres espèces locales. Baie-Sainte-Catherine est l'un des meilleurs endroits au Québec pour
-                                        observer ces animaux dans leur environnement naturel.
-                                    </p>
-                                </div>
-                                <a href="#" class="button button_rounded">Voir Plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card_decouvrir">
-                            <div class="card_media">
-                                <img src="./assets/images/img_decouvrir_3.jpg" alt="Image de plage 2" />
-                            </div>
-                            <div class="card_content">
-                                <div class="texts">
-                                    <div class="card_title">
-                                        <p>17 Mars 2025</p>
-                                        <h2>Les Tides et L’Escarpement de Baie Sainte-Catherine</h2>
-                                    </div>
-                                    <p>
-                                        Saviez-vous que la Baie Sainte-Catherine possède l'un des plus grands écarts de marée au Québec ? La région est idéale
-                                        pour observer le phénomène des marées basses et hautes, où des étendues de sable et des roches deviennent visibles,
-                                        créant un paysage en constante évolution. L'escapement rocheux qui borde la baie offre également des vues imprenables
-                                        sur le fleuve et les montagnes environnantes, ajoutant une touche spectaculaire à l'expérience de découverte.
-                                    </p>
-                                </div>
-                                <a href="#" class="button button_rounded">Voir Plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card_decouvrir">
-                            <div class="card_media">
-                                <img src="./assets/images/img_decouvrir_4.jpg" alt="Image de grotte" />
-                            </div>
-                            <div class="card_content">
-                                <div class="texts">
-                                    <div class="card_title">
-                                        <p>22 avril 2025</p>
-                                        <h2>Les Grottes de Baie Sainte-Catherine</h2>
-                                    </div>
-                                    <p>
-                                        Explorez les mystérieuses grottes de Baie Sainte-Catherine, un site caché qui se dévoile lors des marées basses. Formées
-                                        au fil des siècles par l’érosion des vagues et des vents, ces cavernes naturelles sont parfaites pour les aventuriers en
-                                        quête de beauté et de tranquillité. Elles offrent un cadre unique pour découvrir la géologie locale et admirer des
-                                        formations rocheuses spectaculaires, tout en étant immergé dans la sérénité du paysage marin.
-                                    </p>
-                                </div>
-                                <a href="#" class="button button_rounded">Voir Plus</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
-            </div>
-        </div>
-    </div>
 </section>
 
 <section class="infolettre">
     <div class="wrapper">
-        <h2>Vous voulez rester à jour?</h2>
-        <h3>Abonnez vous à l’infolettre!</h3>
-        <div class="champs">
+        <h2 data-scrolly="fromBottom">Vous voulez rester à jour?</h2>
+        <h3 data-scrolly="fromBottom">Abonnez vous à l’infolettre!</h3>
+        <div class="champs" data-scrolly="fromBottom">
             <a href="#" class="button">Inscrivez votre e-mail</a>
             <a href="#" class="button">S'abonner</a>
         </div>

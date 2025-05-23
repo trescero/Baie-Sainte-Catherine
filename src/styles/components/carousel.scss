@@ -1,0 +1,47 @@
+.swiper {
+    width: 100%;
+
+    padding-bottom: 60px;
+
+    overflow: visible;
+}
+
+.swiper-pagination-bullet {
+    background: var(--color-primary-dark);
+    opacity: 1;
+    width: 45px;
+    height: 10px;
+    border-radius: 30px;
+
+    transition: all 0.3s $ease-in-out-expo;
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--color-primary);
+    opacity: 1;
+    width: 65px;
+    height: 10px;
+    border-radius: 30px;
+
+    transition: all 0.3s $ease-in-out-expo;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    width: 100px;
+    transition: all 0.3s $ease-in-out-expo;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+
+.swiper-button-prev {
+    color: var(--color-white);
+}
+
+.swiper-button-next {
+    color: var(--color-black);
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    color: var(--color-primary);
+}

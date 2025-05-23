@@ -1,3 +1,4 @@
+import ComponentFactory from './ComponentFactory';
 import Icons from './utils/Icons';
 
 class Main {
@@ -7,6 +8,10 @@ class Main {
 
   init() {
     Icons.load();
+
+    new ComponentFactory();
+
+    document.documentElement.classList.add('has-js');
   }
 }
 new Main();
