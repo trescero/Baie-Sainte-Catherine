@@ -1,17 +1,29 @@
 .hero {
     position: relative;
-    overflow: hidden;
+    min-height: 750px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: var(--spacing-xl);
+
+    @media screen and (max-width: $breakpoint-sm) {
+        justify-content: center;
+        padding-top: 0;
+    }
+
     .wrapper {
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
         align-items: center;
 
-        height: 750px;
+        height: 100%;
+        width: 100%;
 
         gap: var(--spacing-lg);
-
-        padding: var(--spacing-xl);
     }
 
     .hero_content {
@@ -22,6 +34,10 @@
         justify-content: center;
         align-items: center;
         gap: var(--spacing-lg);
+
+        @media screen and (max-width: $breakpoint-sm) {
+            gap: var(--spacing-md);
+        }
     }
 
     .hero_media {
@@ -34,13 +50,16 @@
 
         z-index: -1;
 
-        overflow: hidden;
-
         img {
-            width: 100vw;
+            width: 100%;
             height: 100%;
             object-position: bottom;
             object-fit: cover;
+        }
+
+        .swiper {
+            height: 100%;
+            padding: 0;
         }
 
         &::after {
@@ -69,6 +88,8 @@
         h2,
         h3 {
             color: white;
+
+            text-align: center;
         }
 
         .text {
@@ -81,6 +102,7 @@
 }
 
 .card_weather {
+    width: 100%;
     .top {
         width: 100%;
         display: flex;
@@ -146,6 +168,10 @@
                     rgba(147, 194, 255, 1) 100%
                 );
             }
+
+            @media screen and (max-width: $breakpoint-sm) {
+                display: none;
+            }
         }
 
         .weather_forecast {
@@ -175,6 +201,10 @@
                 height: 2px;
                 width: 100%;
                 background-color: var(--color-black);
+
+                @media screen and (max-width: $breakpoint-sm) {
+                    display: none;
+                }
             }
 
             .forecast_bottom {
@@ -194,6 +224,10 @@
                         height: 35px;
                         width: 35px;
                     }
+                }
+
+                @media screen and (max-width: $breakpoint-sm) {
+                    display: none;
                 }
             }
         }
@@ -240,5 +274,10 @@
             var(--spacing-md);
 
         background: var(--color-white);
+    }
+
+    @media screen and (max-width: $breakpoint-sm) {
+        width: 100%;
+        position: relative;
     }
 }

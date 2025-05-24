@@ -33,7 +33,7 @@ export default class Carousel {
     if ('autoplay' in this.element.dataset) {
       this.options.autoplay = {
         delay: 6000,
-        pauseOnMouseEnter: true,
+        pauseOnMouseEnter: false,
         disableOnInteraction: false,
       };
     }
