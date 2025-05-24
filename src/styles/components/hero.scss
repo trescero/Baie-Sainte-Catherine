@@ -1,9 +1,6 @@
 .hero {
-    background: url(/assets/images/hero_slide1.png);
-    background-position: bottom;
-    background-repeat: none;
-    background-size: cover;
     position: relative;
+    overflow: hidden;
     .wrapper {
         display: flex;
         flex-direction: column;
@@ -15,6 +12,50 @@
         gap: var(--spacing-lg);
 
         padding: var(--spacing-xl);
+    }
+
+    .hero_content {
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: var(--spacing-lg);
+    }
+
+    .hero_media {
+        position: absolute;
+        bottom: 0;
+        top: 0;
+
+        width: 100vw;
+        height: 100%;
+
+        z-index: -1;
+
+        overflow: hidden;
+
+        img {
+            width: 100vw;
+            height: 100%;
+            object-position: bottom;
+            object-fit: cover;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            height: 100%;
+            width: 100%;
+
+            background: rgba(0, 0, 0, 0.3);
+
+            z-index: 1;
+        }
     }
 
     .title {
