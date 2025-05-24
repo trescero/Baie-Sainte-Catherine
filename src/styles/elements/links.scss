@@ -31,13 +31,13 @@ a {
         left: 0;
         bottom: 0;
 
-        transform: translate(0px, 100%);
+        transform: scale(0);
 
         transition: transform 0.3s ease-in-out;
     }
 
     &:hover::after {
-        transform: translate((0px, -50%));
+        transform: scale(100%);
 
         cursor: pointer;
     }

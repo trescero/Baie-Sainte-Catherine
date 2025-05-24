@@ -17,7 +17,7 @@ export default class Scrolly {
     const items = this.element.querySelectorAll('[data-scrolly]');
     for (let i = 0; i < items.length; i++) {
       const item = items[i];
-      console.log(item);
+      //console.log(item);
       this.observer.observe(item);
     }
   }

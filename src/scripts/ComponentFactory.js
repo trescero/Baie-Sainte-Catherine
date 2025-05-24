@@ -1,11 +1,13 @@
 import Scrolly from './components/Scrolly';
 import Carousel from './components/Carousel';
+import Header from './components/Header';
 
 export default class ComponentFactory {
   constructor() {
     this.componentList = {
       Scrolly,
       Carousel,
+      Header,
     };
 
     this.init();
