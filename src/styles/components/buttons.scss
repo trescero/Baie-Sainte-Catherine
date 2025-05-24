@@ -47,6 +47,7 @@
     &:hover {
         color: white;
         text-decoration: none;
+        cursor: pointer;
         &::before {
             width: 100%;
         }

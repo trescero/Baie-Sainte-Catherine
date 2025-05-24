@@ -16,6 +16,9 @@
     align-items: center;
     gap: var(--spacing-sm);
 
+    overflow: hidden;
+    position: relative;
+
     .card_media {
         width: 70px;
         height: 70px;
@@ -40,12 +43,31 @@
         text-align: center;
     }
 
-    &:hover {
-        background: var(--color-primary);
+    &::before {
+        content: '';
+        background: var(--color-cartes);
+        height: 100%;
+        width: 100%;
+
+        display: block;
+        z-index: -1;
+
+        position: absolute;
+        left: 0;
+        bottom: 0;
+
+        transform: translateY(110%);
+
+        transition: all 0.3s ease-in-out;
     }
 
-    &:active {
+    &:hover::before {
+        transform: translateY(0);
         background: var(--color-primary-dark);
+    }
+
+    &:active::before {
+        background: var(--color-primary);
     }
 }
 
@@ -73,6 +95,10 @@
     &:hover {
         color: var(--color-white);
         text-decoration: none;
+
+        img {
+            transform: scale(120%);
+        }
     }
 
     .card_media {
@@ -87,6 +113,8 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
+
+            transition: all 0.3s ease-in-out;
         }
 
         .overlay {
@@ -97,7 +125,7 @@
             height: 100%;
             background: linear-gradient(
                 to bottom,
-                rgba(0, 0, 0, 0.8) 50%,
+                rgba(0, 0, 0, 0.8) 100%,
                 rgba(0, 0, 0, 0) 100%
             );
         }

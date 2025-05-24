@@ -40,8 +40,8 @@
                     justify-content: center;
                     align-items: center;
 
-                    width: fit-content;
-                    height: fit-content;
+                    width: 70px;
+                    height: 70px;
                     &:hover {
                         text-decoration: none;
                     }
@@ -50,6 +50,17 @@
             .icon {
                 width: 60px;
                 height: 60px;
+
+                fill: var(--color-white);
+
+                transition: all 0.3s ease-in-out;
+
+                &:hover {
+                    fill: var(--color-primary);
+
+                    width: 70px;
+                    height: 70px;
+                }
             }
             .info {
                 display: flex;

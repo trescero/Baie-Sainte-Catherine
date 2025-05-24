@@ -19,4 +19,15 @@
 
         list-style-type: none;
     }
+
+    a,
+    h3 {
+        &:hover {
+            color: var(--color-primary);
+        }
+
+        &:active {
+            color: var(--color-primary-dark);
+        }
+    }
 }
