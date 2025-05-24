@@ -22,10 +22,92 @@ export default class Carousel {
   }
 
   setOptions() {
-    if ('split' in this.element.dataset) {
+    if ('split1' in this.element.dataset) {
       this.options.breakpoints = {
+        1440: {
+          slidesPerView: 3,
+        },
+        1024: {
+          slidesPerView: 2.1,
+        },
         768: {
+          slidesPerView: 2,
+        },
+        0: {
+          slidesPerView: 1,
+        },
+      };
+    }
+
+    if ('split2' in this.element.dataset) {
+      this.options.breakpoints = {
+        1440: {
+          slidesPerView: 3,
+        },
+        1260: {
+          slidesPerView: 2.7,
+        },
+        1170: {
           slidesPerView: 2.5,
+        },
+        1100: {
+          slidesPerView: 2.2,
+        },
+        1000: {
+          slidesPerView: 2.1,
+        },
+        850: {
+          slidesPerView: 1.7,
+        },
+        768: {
+          slidesPerView: 1.5,
+        },
+        660: {
+          slidesPerView: 1.4,
+        },
+        580: {
+          slidesPerView: 1.2,
+        },
+        480: {
+          slidesPerView: 1,
+        },
+        1: {
+          slidesPerView: 1,
+        },
+      };
+    }
+
+    if ('split3' in this.element.dataset) {
+      this.options.breakpoints = {
+        1440: {
+          slidesPerView: 3,
+        },
+        1260: {
+          slidesPerView: 2.7,
+        },
+        1170: {
+          slidesPerView: 2.5,
+        },
+        1100: {
+          slidesPerView: 2.2,
+        },
+        1000: {
+          slidesPerView: 2.1,
+        },
+        850: {
+          slidesPerView: 1.7,
+        },
+        768: {
+          slidesPerView: 1.5,
+        },
+        660: {
+          slidesPerView: 1.4,
+        },
+        580: {
+          slidesPerView: 1.2,
+        },
+        480: {
+          slidesPerView: 1,
         },
       };
     }
