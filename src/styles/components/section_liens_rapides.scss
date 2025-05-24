@@ -7,6 +7,10 @@
         gap: var(--spacing-lg);
 
         padding: var(--spacing-xl) 0;
+
+        @media screen and (max-width: $breakpoint-sm) {
+            padding: var(--spacing-lg) 0;
+        }
     }
 
     .section_title {
@@ -17,9 +21,20 @@
     }
 
     .cards_liens {
+        width: 100%;
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr;
         gap: 20px;
+
+        @media screen and (max-width: $breakpoint-md) {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        @media screen and (max-width: $breakpoint-sm) {
+            grid-template-columns: 1fr 1fr;
+        }
+        @media screen and (max-width: $breakpoint-xs) {
+            grid-template-columns: 1fr;
+        }
     }
 }
 
@@ -30,4 +45,8 @@
     margin: 0 0 0 auto;
 
     display: block;
+
+    @media screen and (max-width: $breakpoint-sm) {
+        display: none;
+    }
 }
