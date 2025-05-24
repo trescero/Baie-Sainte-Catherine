@@ -218,16 +218,27 @@
 
     width: 100%;
     height: 100%;
+
     max-width: 100%;
     overflow: hidden;
 
-    overflow: hidden;
     background: var(--color-white);
+
+    @media screen and (max-width: $breakpoint-md) {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+    }
 
     .card_media {
         width: 100%;
         height: 100%;
         line-height: 0;
+
+        @media screen and (max-width: $breakpoint-md) {
+            max-height: 250px;
+        }
 
         img {
             height: 100%;
@@ -239,10 +250,17 @@
     .card_content {
         padding: 40px 80px;
 
+        height: 100%;
+
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         align-items: flex-start;
+        gap: var(--spacing-md);
+
+        @media screen and (max-width: $breakpoint-sm) {
+            padding: 20px 40px;
+        }
 
         .card_title {
             display: flex;
