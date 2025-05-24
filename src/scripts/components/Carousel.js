@@ -28,7 +28,7 @@ export default class Carousel {
           slidesPerView: 3,
         },
         1024: {
-          slidesPerView: 2.1,
+          slidesPerView: 2.5,
         },
         768: {
           slidesPerView: 2,
@@ -44,34 +44,16 @@ export default class Carousel {
         1440: {
           slidesPerView: 3,
         },
-        1260: {
-          slidesPerView: 2.7,
-        },
-        1170: {
+        1024: {
           slidesPerView: 2.5,
         },
-        1100: {
-          slidesPerView: 2.2,
-        },
-        1000: {
-          slidesPerView: 2.1,
-        },
-        850: {
-          slidesPerView: 1.7,
-        },
         768: {
-          slidesPerView: 1.5,
+          slidesPerView: 2,
         },
-        660: {
-          slidesPerView: 1.4,
+        560: {
+          slidesPerView: 1.3,
         },
-        580: {
-          slidesPerView: 1.2,
-        },
-        480: {
-          slidesPerView: 1,
-        },
-        1: {
+        0: {
           slidesPerView: 1,
         },
       };
