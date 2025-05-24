@@ -16,6 +16,11 @@
         justify-content: flex-start;
         align-items: flex-start;
         gap: var(--spacing-lg);
+
+        @media screen and (max-width: $breakpoint-xs) {
+            justify-content: center;
+            align-items: center;
+        }
     }
 
     .informations {
@@ -23,12 +28,27 @@
         width: 100%;
         grid-template-columns: 1fr 1fr;
 
+        @media screen and (max-width: $breakpoint-xs) {
+            grid-template-columns: 1fr;
+
+            gap: var(--spacing-md);
+        }
+
         .coordonnes {
             display: flex;
             flex-direction: column;
             justify-content: flex-start;
             align-items: flex-start;
             gap: 20px;
+
+            padding-right: var(--spacing-md);
+
+            @media screen and (max-width: $breakpoint-xs) {
+                justify-content: center;
+                align-items: center;
+
+                padding: 0 var(--spacing-lg);
+            }
 
             .socials {
                 display: flex;
@@ -62,12 +82,24 @@
                     height: 70px;
                 }
             }
+
             .info {
                 display: flex;
                 flex-direction: column;
                 justify-content: flex-start;
                 align-items: flex-start;
                 gap: var(--spacing-xs);
+
+                @media screen and (max-width: $breakpoint-xs) {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+
+            .hotel {
+                text-align: center;
             }
         }
 
@@ -77,6 +109,12 @@
             justify-content: flex-start;
             align-items: flex-start;
             gap: 20px;
+
+            @media screen and (max-width: $breakpoint-xs) {
+                justify-content: center;
+                align-items: center;
+            }
+
             ul {
                 list-style-type: none;
 
@@ -88,7 +126,17 @@
 
                 padding: 0;
                 margin: 0;
+
+                @media screen and (max-width: $breakpoint-xs) {
+                    justify-content: center;
+                    align-items: center;
+                }
             }
+        }
+    }
+    .copyright p {
+        @media screen and (max-width: $breakpoint-xs) {
+            text-align: center;
         }
     }
 }

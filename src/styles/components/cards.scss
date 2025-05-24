@@ -250,14 +250,17 @@
     .card_content {
         padding: 40px 80px;
 
-        height: 100%;
-
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         align-items: flex-start;
         gap: var(--spacing-md);
 
+        @media screen and (max-width: $breakpoint-md) {
+            flex-grow: 1;
+
+            padding-inline-start: 20px 40px;
+        }
         @media screen and (max-width: $breakpoint-sm) {
             padding: 20px 40px;
         }
