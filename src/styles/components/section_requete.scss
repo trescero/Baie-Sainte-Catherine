@@ -1,0 +1,21 @@
+section.form {
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+
+        padding: var(--spacing-xl) 0;
+
+        @media screen and (max-width: $breakpoint-sm) {
+            padding: var(--spacing-lg) 0;
+            gap: var(--spacing-md);
+        }
+    }
+
+    .section_title {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+}

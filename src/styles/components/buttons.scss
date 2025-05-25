@@ -1,3 +1,8 @@
+button {
+    all: unset;
+    position: relative;
+}
+
 .button {
     display: flex;
     justify-content: center;
@@ -14,6 +19,9 @@
     overflow: hidden;
 
     position: relative;
+    cursor: pointer;
+
+    z-index: 0;
 
     &::after {
         content: '';
@@ -45,9 +53,8 @@
     }
 
     &:hover {
-        color: white;
         text-decoration: none;
-        cursor: pointer;
+
         &::before {
             width: 100%;
         }
