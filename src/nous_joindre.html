@@ -3,24 +3,24 @@
 <section class="informations">
     <div class="wrapper">
         <div class="section_content">
-            <div class="section_title" data-scrolly="fromBottom">
+            <div class="section_title" data-scrolly="fromLeft">
                 <h1>Informations des bureaux</h1>
                 <h2>Comment nous retrouver</h2>
             </div>
 
             <div class="texts">
-                <div class="edifice info">
+                <div class="edifice info" data-scrolly="fromLeft">
                     <h3>Édifice municipal Albert-Boulianne</h3>
                     <p>308 Rue Leclerc, Baie-Sainte-Catherine, QC G0T 1A0</p>
                 </div>
-                <div class="heures info">
+                <div class="heures info" data-scrolly="fromLeft">
                     <h3>Heures d’ouverture:</h3>
                     <p>Lundi - Jeudi: Ouvert de 8:30 AM à 4:30 PM, fermé de 12:00 PM à 1:00 PM</p>
                     <p>Vendredi: Fermé</p>
                 </div>
             </div>
         </div>
-        <div class="section_media">
+        <div class="section_media" data-scrolly="fromRight">
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10657.120043697674!2d-69.73562382421281!3d48.10483391867806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cbfd315be0748cf%3A0x795e89795bbe65c7!2sBaie-Sainte-Catherine%2C%20QC%20G0T%201A0!5e0!3m2!1sen!2sca!4v1748137625084!5m2!1sen!2sca"
                 width="695"
@@ -44,40 +44,44 @@
         <div class="section_content">
             <div class="texts">
                 <h3>Édifice municipal Albert-Boulianne</h3>
-                <div class="info">
+                <div class="links">
                     <p>Addresse: 308 Rue Leclerc, Baie-Sainte-Catherine, QC G0T 1A0, Canada</p>
-                    <p>
-                        Téléphone:
-                        <a href="tel:14182372677">+1 418-237-2677</a>
-                    </p>
-                    <p>
-                        E-Mail:
-                        <a href="mailto:municipalite@baiestecatherine.com">municipalite@baiestecatherine.com</a>
-                    </p>
-                    <p>
-                        Site Web:
-                        <a href="index.html">www.baiestecatherine.com</a>
-                    </p>
+                    <div class="info">
+                        <p>Téléphone:</p>
+                        <a href="tel:14182372677" class="link_underline">+1 418-237-2677</a>
+                    </div>
+                    <div class="info">
+                        <p>E-Mail:</p>
+                        <a href="mailto:municipalite@baiestecatherine.com" class="link_underline">municipalite@baiestecatherine.com</a>
+                    </div>
+                    <div class="info">
+                        <p>Site Web:</p>
+                        <a href="index.html" class="link_underline">www.baiestecatherine.com</a>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class="secttion_media">
+        <div class="section_media">
             <div class="grid_videos">
                 <div class="video" data-component="YouTube" data-video-id="glxULceEEjA">
                     <div class="video__media js-video">
                         <img class="js-poster" src="assets/images/poster1.jpg" alt="Spectactle de musique" />
-                        <svg class="icon icon--xl">
-                            <use xlink:href="#icon-play"></use>
-                        </svg>
+                        <div class="icon-wrapper">
+                            <svg class="icon icon--xl">
+                                <use xlink:href="#icon-play"></use>
+                            </svg>
+                        </div>
                     </div>
                 </div>
                 <div class="video" data-component="YouTube" data-video-id="ySNiaZ0Vy8Q">
                     <div class="video__media js-video">
                         <img class="js-poster" src="assets/images/poster2.jpg" alt="Spectactle de musique" />
-                        <svg class="icon icon--xl">
-                            <use xlink:href="#icon-play"></use>
-                        </svg>
+                        <div class="icon-wrapper">
+                            <svg class="icon icon--xl">
+                                <use xlink:href="#icon-play"></use>
+                            </svg>
+                        </div>
                     </div>
                 </div>
             </div>
