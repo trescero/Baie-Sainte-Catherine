@@ -105,7 +105,6 @@
             </div>
         </div>
     </div>
-    <span class="separator"></span>
 </section>
 
 <section class="form">
@@ -120,22 +119,27 @@
                     <div class="input">
                         <label class="input__label" for="surname">Prénom</label>
                         <input class="input__element" type="text" name="surname" id="surname" placeholder="Votre Prénom" required />
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="name">Nom</label>
                         <input class="input__element" type="text" name="name" id="name" placeholder="Votre Nom" required />
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="address">Adresse complète (Numéro civique + Rue)</label>
                         <input class="input__element" type="text" name="address" id="address" placeholder="ex: 123 rue des Censitaires" required />
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="postal">Code Postal</label>
                         <input class="input__element" type="text" name="postal" id="postal" placeholder="ex: J3X 2C7" required />
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="city">Ville</label>
                         <input class="input__element" type="text" name="city" id="city" placeholder="ex: Longueil" required />
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input select">
                         <label class="input__label" for="province">Province</label>
@@ -155,6 +159,7 @@
                             <option value="nu">Nunavut</option>
                             <option value="yu">Yukon</option>
                         </select>
+                        <p class="error_text">Veuillez sélectionner une option.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="phone">Numéro de téléphone</label>
@@ -167,12 +172,14 @@
                             pattern="^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s\.\-]?\d{3}[\s\.\-]?\d{4}$"
                             required
                         />
+                        <p class="error_text">Veuillez entrer un numéro de téléphone valide.</p>
                     </div>
                     <div class="input">
                         <label class="input__label" for="email">Addresse courriel</label>
                         <input class="input__element" type="email" name="email" id="email" placeholder="ex: bobtremblay@gmail.com" required />
+                        <p class="error_text">Veuillez entrer une adresse courriel valide.</p>
                     </div>
-                    <div class="method">
+                    <div class="method grid-fullwidth">
                         <h3>Méthode de contact</h3>
                         <div class="form__list" data-input-container>
                             <div class="input radio">
@@ -184,6 +191,7 @@
                                 <label class="input__label" for="method2">Je veut me faire contacter par courriel</label>
                             </div>
                         </div>
+                        <p class="error_text">Veuillez sélectionner une option.</p>
                     </div>
                 </fieldset>
                 <fieldset class="grid">
@@ -195,14 +203,17 @@
                             <option value="demande">Demande de renseignements</option>
                             <option value="reserve">Réservation de salle</option>
                         </select>
+                        <p class="error_text">Veuillez sélectionner une option.</p>
                     </div>
-                    <div class="input textarea u-grid-fullwidth">
+                    <div class="input textarea grid-fullwidth">
                         <label class="input__label" for="comment">Commentaire</label>
                         <textarea class="input__element" name="comment" id="comment" maxlength="500" required></textarea>
+                        <p class="error_text">Veuillez remplir ce champ.</p>
                     </div>
                     <div class="input checkbox">
                         <input class="input__element" type="checkbox" name="optin[]" id="optin" value="true" required />
                         <label class="input__label" for="optin">Je consente à l’utilisation des mes données pour me contacter</label>
+                        <p class="error_text">Vous devez accepter cette condition pour continuer.</p>
                     </div>
                 </fieldset>
                 <footer class="form_footer">

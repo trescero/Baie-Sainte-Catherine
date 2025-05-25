@@ -7,6 +7,9 @@ section.informations {
 
         padding: var(--spacing-xl) 0;
 
+        @media screen and (max-width: $breakpoint-md) {
+            grid-template-columns: 1fr;
+        }
         @media screen and (max-width: $breakpoint-sm) {
             padding: var(--spacing-lg) 0;
             gap: var(--spacing-md);
@@ -50,5 +53,9 @@ section.informations {
         gap: 10px;
 
         max-width: 485px;
+    }
+
+    iframe {
+        width: 100% !important;
     }
 }

@@ -36,5 +36,9 @@ section.contacter {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: var(--spacing-md);
+
+        @media screen and (max-width: $breakpoint-md) {
+            grid-template-columns: 1fr;
+        }
     }
 }
