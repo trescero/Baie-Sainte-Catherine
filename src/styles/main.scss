@@ -5,6 +5,7 @@
 // TOOLS
 // mixins et fonctions utilisés globalement dans le SCSS (Sass)
 @import 'tools/typo';
+@import 'tools/cover.scss';
 
 // SETTINGS
 // Contient les variables sur les polices, les définitions de couleurs, les définitions de  grandeurs,   etc.
@@ -44,3 +45,4 @@
 @import '../../node_modules/swiper/swiper-bundle';
 @import 'components/carousel.scss';
 @import 'components/scrolly.scss';
+@import 'components/video.scss';

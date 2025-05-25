@@ -24,6 +24,11 @@ section.informations {
         gap: var(--spacing-lg);
     }
 
+    .section_media {
+        display: flex;
+        justify-content: flex-end;
+    }
+
     .texts {
         display: flex;
         flex-direction: column;
