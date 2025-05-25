@@ -16,9 +16,17 @@
         align-items: center;
         gap: var(--spacing-sm);
 
+        width: fit-content;
+
         @media screen and (max-width: $breakpoint-sm) {
             flex-direction: column;
             gap: var(--spacing-xs);
         }
+    }
+
+    .input__element {
+        height: 44px;
+        padding: 0 20px 0 10px;
+        border-radius: 100px;
     }
 }
