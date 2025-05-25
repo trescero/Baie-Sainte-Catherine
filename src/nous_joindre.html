@@ -146,15 +146,19 @@
                 </div>
                 <div class="method">
                     <h3>Méthode de contact</h3>
-                    <div class="input radio">
-                        <input class="input__element" type="radio" name="method[]" id="method1" value="phone" required />
-                        <label class="input__label" for="method1">Je veux me faire contacter par téléphone</label>
-                    </div>
-                    <div class="input radio">
-                        <input class="input__element" type="radio" name="method[]" id="method2" value="mail" required />
-                        <label class="input__label" for="method2">Je veut me faire contacter par courriel</label>
+                    <div class="inputs">
+                        <div class="input radio">
+                            <input class="input__element" type="radio" name="method[]" id="method1" value="phone" required />
+                            <label class="input__label" for="method1">Je veux me faire contacter par téléphone</label>
+                        </div>
+                        <div class="input radio">
+                            <input class="input__element" type="radio" name="method[]" id="method2" value="mail" required />
+                            <label class="input__label" for="method2">Je veut me faire contacter par courriel</label>
+                        </div>
                     </div>
                 </div>
+            </fieldset>
+            <fieldset class="grid">
                 <div class="input select">
                     <label class="input__label" for="subject">Sujet</label>
                     <select class="input__element" name="subject" id="subject" required>
