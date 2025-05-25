@@ -2,6 +2,7 @@ import Scrolly from './components/Scrolly';
 import Carousel from './components/Carousel';
 import Header from './components/Header';
 import YouTube from './components/YouTube';
+import Form from './components/Form';
 
 export default class ComponentFactory {
   constructor() {
@@ -10,6 +11,7 @@ export default class ComponentFactory {
       Carousel,
       Header,
       YouTube,
+      Form,
     };
 
     this.init();

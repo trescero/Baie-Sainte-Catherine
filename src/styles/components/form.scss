@@ -23,6 +23,24 @@
     justify-content: flex-end;
 }
 
+.form__body {
+    .is-sent & {
+        display: none;
+    }
+}
+
+.form__confirmation {
+    display: none;
+
+    .is-sent & {
+        display: block;
+    }
+}
+
+/*
+   input
+   ========================================================================== */
+
 .input__label {
     display: block;
     font-family: var(--font-primary);
@@ -31,8 +49,9 @@
 
 .input__element {
     border-radius: var(--input-radius);
-    border: 2px solid var(--color-disabled);
     background-color: var(--color-white);
+    box-shadow: 0 0 0 3px var(--color-disabled);
+    border: none;
     cursor: pointer;
     font-family: inherit;
     outline: none;
@@ -196,7 +215,7 @@
 
     grid-column: 1 / -1 !important;
 
-    .inputs {
+    .form__list {
         display: flex;
         gap: var(--spacing-md);
     }
@@ -204,4 +223,22 @@
 
 .subject {
     max-width: 50%;
+}
+
+/*
+   error
+   ========================================================================== */
+
+.error {
+    .input__element,
+    &.checkbox .input__label::before,
+    &.radio .input__label::before,
+    .checkbox .input__label::before,
+    .radio .input__label::before {
+        box-shadow: inset 0 0 0 3px var(--color-error);
+    }
+
+    .input__label {
+        color: var(--color-error);
+    }
 }

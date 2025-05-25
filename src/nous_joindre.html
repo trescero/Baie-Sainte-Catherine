@@ -95,89 +95,106 @@
             <h1>Requête citoyenne</h1>
         </div>
 
-        <form action="" class="form" autocomplete="off">
-            <fieldset class="grid">
-                <div class="input">
-                    <label class="input__label" for="surname">Prénom</label>
-                    <input class="input__element" type="text" name="surname" id="surname" placeholder="Votre Prénom" required />
-                </div>
-                <div class="input">
-                    <label class="input__label" for="name">Nom</label>
-                    <input class="input__element" type="text" name="name" id="name" placeholder="Votre Nom" required />
-                </div>
-                <div class="input">
-                    <label class="input__label" for="address">Adresse complète (Numéro civique + Rue)</label>
-                    <input class="input__element" type="text" name="address" id="address" placeholder="ex: 123 rue des Censitaires" required />
-                </div>
-                <div class="input">
-                    <label class="input__label" for="postal">Code Postal</label>
-                    <input class="input__element" type="text" name="postal" id="postal" placeholder="ex: J3X 2C7" required />
-                </div>
-                <div class="input">
-                    <label class="input__label" for="city">Ville</label>
-                    <input class="input__element" type="text" name="city" id="city" placeholder="ex: Longueil" required />
-                </div>
-                <div class="input select">
-                    <label class="input__label" for="province">Province</label>
-                    <select class="input__element" name="province" id="province" required>
-                        <option value="" hidden>Choisir une province</option>
-                        <option value="al">Alberta</option>
-                        <option value="cb">Colombie-Britannique</option>
-                        <option value="ma">Manitoba</option>
-                        <option value="nb">Nouveau-Brunswick</option>
-                        <option value="tn">Terre-Neuve-et-Labrador</option>
-                        <option value="ne">Nouvelle-Écosse</option>
-                        <option value="on">Ontario</option>
-                        <option value="il">Île-du-Prince-Édouard</option>
-                        <option value="qc">Québec</option>
-                        <option value="sa">Saskatchewan</option>
-                        <option value="te">Territoires du Nord-Ouest</option>
-                        <option value="nu">Nunavut</option>
-                        <option value="yu">Yukon</option>
-                    </select>
-                </div>
-                <div class="input">
-                    <label class="input__label" for="phone">Numéro de téléphone</label>
-                    <input class="input__element" type="text" name="phone" id="phone" placeholder="ex: (111) - 222 - 3333" required />
-                </div>
-                <div class="input">
-                    <label class="input__label" for="email">Addresse courriel</label>
-                    <input class="input__element" type="text" name="email" id="email" placeholder="ex: bobtremblay@gmail.com" required />
-                </div>
-                <div class="method">
-                    <h3>Méthode de contact</h3>
-                    <div class="inputs">
-                        <div class="input radio">
-                            <input class="input__element" type="radio" name="method[]" id="method1" value="phone" required />
-                            <label class="input__label" for="method1">Je veux me faire contacter par téléphone</label>
-                        </div>
-                        <div class="input radio">
-                            <input class="input__element" type="radio" name="method[]" id="method2" value="mail" required />
-                            <label class="input__label" for="method2">Je veut me faire contacter par courriel</label>
+        <form action="" class="form" autocomplete="off" data-component="Form">
+            <div class="form__body">
+                <fieldset class="grid">
+                    <div class="input">
+                        <label class="input__label" for="surname">Prénom</label>
+                        <input class="input__element" type="text" name="surname" id="surname" placeholder="Votre Prénom" required />
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="name">Nom</label>
+                        <input class="input__element" type="text" name="name" id="name" placeholder="Votre Nom" required />
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="address">Adresse complète (Numéro civique + Rue)</label>
+                        <input class="input__element" type="text" name="address" id="address" placeholder="ex: 123 rue des Censitaires" required />
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="postal">Code Postal</label>
+                        <input class="input__element" type="text" name="postal" id="postal" placeholder="ex: J3X 2C7" required />
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="city">Ville</label>
+                        <input class="input__element" type="text" name="city" id="city" placeholder="ex: Longueil" required />
+                    </div>
+                    <div class="input select">
+                        <label class="input__label" for="province">Province</label>
+                        <select class="input__element" name="province" id="province" required>
+                            <option value="" hidden>Choisir une province</option>
+                            <option value="al">Alberta</option>
+                            <option value="cb">Colombie-Britannique</option>
+                            <option value="ma">Manitoba</option>
+                            <option value="nb">Nouveau-Brunswick</option>
+                            <option value="tn">Terre-Neuve-et-Labrador</option>
+                            <option value="ne">Nouvelle-Écosse</option>
+                            <option value="on">Ontario</option>
+                            <option value="il">Île-du-Prince-Édouard</option>
+                            <option value="qc">Québec</option>
+                            <option value="sa">Saskatchewan</option>
+                            <option value="te">Territoires du Nord-Ouest</option>
+                            <option value="nu">Nunavut</option>
+                            <option value="yu">Yukon</option>
+                        </select>
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="phone">Numéro de téléphone</label>
+                        <input
+                            class="input__element"
+                            type="tel"
+                            name="phone"
+                            id="phone"
+                            placeholder="ex: (111) - 222 - 3333"
+                            pattern="^(\+\d{1,2}\s?)?\(?\d{3}\)?[\s\.\-]?\d{3}[\s\.\-]?\d{4}$"
+                            required
+                        />
+                    </div>
+                    <div class="input">
+                        <label class="input__label" for="email">Addresse courriel</label>
+                        <input class="input__element" type="email" name="email" id="email" placeholder="ex: bobtremblay@gmail.com" required />
+                    </div>
+                    <div class="method">
+                        <h3>Méthode de contact</h3>
+                        <div class="form__list" data-input-container>
+                            <div class="input radio">
+                                <input class="input__element" type="radio" name="method[]" id="method1" value="phone" required />
+                                <label class="input__label" for="method1">Je veux me faire contacter par téléphone</label>
+                            </div>
+                            <div class="input radio">
+                                <input class="input__element" type="radio" name="method[]" id="method2" value="mail" required />
+                                <label class="input__label" for="method2">Je veut me faire contacter par courriel</label>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </fieldset>
-            <fieldset class="grid">
-                <div class="input select">
-                    <label class="input__label" for="subject">Sujet</label>
-                    <select class="input__element" name="subject" id="subject" required>
-                        <option value="" hidden>Choisir un sujet</option>
-                        <option value="permis">Permis de stationnement</option>
-                        <option value="demande">Demande de renseignements</option>
-                        <option value="reserve">Réservation de salle</option>
-                    </select>
-                </div>
-                <div class="input textarea u-grid-fullwidth">
-                    <label class="input__label" for="comment">Commentaire</label>
-                    <textarea class="input__element" name="comment" id="comment" maxlength="500" required></textarea>
-                </div>
-                <div class="input checkbox">
-                    <input class="input__element" type="checkbox" name="optin[]" id="optin" value="true" />
-                    <label class="input__label" for="optin">Je consente à l’utilisation des mes données pour me contacter</label>
-                </div>
-                <button class="button">Soumettre</button>
-            </fieldset>
+                </fieldset>
+                <fieldset class="grid">
+                    <div class="input select">
+                        <label class="input__label" for="subject">Sujet</label>
+                        <select class="input__element" name="subject" id="subject" required>
+                            <option value="" hidden>Choisir un sujet</option>
+                            <option value="permis">Permis de stationnement</option>
+                            <option value="demande">Demande de renseignements</option>
+                            <option value="reserve">Réservation de salle</option>
+                        </select>
+                    </div>
+                    <div class="input textarea u-grid-fullwidth">
+                        <label class="input__label" for="comment">Commentaire</label>
+                        <textarea class="input__element" name="comment" id="comment" maxlength="500" required></textarea>
+                    </div>
+                    <div class="input checkbox">
+                        <input class="input__element" type="checkbox" name="optin[]" id="optin" value="true" required />
+                        <label class="input__label" for="optin">Je consente à l’utilisation des mes données pour me contacter</label>
+                    </div>
+                </fieldset>
+                <footer class="form_footer">
+                    <button class="button">Soumettre</button>
+                </footer>
+            </div>
+
+            <div class="form__confirmation">
+                <h2>Merci</h2>
+                <p>Votre formulaire a bien été envoyé.</p>
+            </div>
         </form>
     </div>
 </section>
