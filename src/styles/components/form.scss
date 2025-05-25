@@ -33,7 +33,9 @@
     display: none;
 
     .is-sent & {
-        display: block;
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-md);
     }
 }
 
@@ -219,13 +221,19 @@
         width: unset;
     }
 
-    .form__list {
+    .radio_buttons {
         display: flex;
         gap: var(--spacing-md);
 
         @media screen and (max-width: $breakpoint-sm) {
             flex-direction: column;
         }
+    }
+
+    .form__list {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-xs);
     }
 }
 
